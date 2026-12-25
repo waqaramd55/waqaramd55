@@ -6,10 +6,10 @@ Second-year BS Artificial Intelligence student at NUTECH, Islamabad (CGPA 3.95/4
 
 - Technical Head of Fastn Builders Group, NUTECH's student builder community
 - Previously an ML engineering intern at FlyRank AI, and an app backend developer and instructor at Teerop, where I taught Flutter
-- **1st place**, KIRO Hackathon 2026 (NICAT and AWS Student Builder Group), out of 25 university teams
-- **3rd place**, App Development Competition, ISCE 2026
-- **1st place**, Quiz Competition, IEEE Fest 2025 at NUTECH
-- **Top Performer Award**, HEC Generative AI Application Developer Training, Cohort 3 (2026)
+- **1st place** - KIRO Hackathon 2026 (NICAT and AWS Student Builder Group), out of 25 university teams
+- **3rd place** - App Development Competition, ISCE 2026
+- **1st place** - Quiz Competition, IEEE Fest 2025 at NUTECH
+- **Top Performer Award** - HEC Generative AI Application Developer Training, Cohort 3 (2026)
 
 **[LinkedIn](https://www.linkedin.com/in/wqrahmed55)** &nbsp;·&nbsp; **[wqrahmed55@gmail.com](mailto:wqrahmed55@gmail.com)**
 
